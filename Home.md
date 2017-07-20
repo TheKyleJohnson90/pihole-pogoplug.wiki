@@ -60,7 +60,7 @@ Check to make sure it you are using the full sd card and have enough space. (aft
 
 `apt-get install curl`
 
-`apt-get install git-all`
+`apt-get install git-core`
 
 **Remove unneeded software:**
 
