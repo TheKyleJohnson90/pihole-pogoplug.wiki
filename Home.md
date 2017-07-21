@@ -1,5 +1,11 @@
 # PiHole on the Pogoplug Mobile (v4)
 
+Why not just use a raspberry pi? 
+1. The cost is less then $ 30 total and you have a fully working solution (almost half what you will spend with the pi) vs the raspberry pi where you need to by a power cable, Ethernet cable, case, SD card etc; all on top of the $ 35 pi. 
+2. The Ethernet port is gigabit 1000MBs on the Pogoplug vs only 100MBs on the PI; SO TEN times faster!!! What?!!
+3. Supports full SD cards, also micro SD cards via the SD adapter which is usually included when buying a micro SD Card. 
+4. Already built to run in a headless mode.
+
 Follow the steps below in order to setup your Pogoplug with PiHole.
 
 ### Items:
